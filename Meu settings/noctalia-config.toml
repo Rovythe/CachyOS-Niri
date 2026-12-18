@@ -1,0 +1,366 @@
+qconfig_version = 11
+
+[bar.default]
+background_opacity = 0.4499999899417162
+capsule_thickness = 0.6499999891966581
+concave_edge_corners = false
+end = [ "media", "tray", "volume", "session" ]
+font_weight = 700
+margin_ends = 0
+radius = 0
+radius_top_left = 0
+radius_top_right = 0
+scale = 0.7500000037252903
+shadow = false
+start = [ "workspaces", "launcher", "cpu" ]
+thickness = 16
+
+[calendar]
+dedupe_events = true
+enabled = true
+
+    [calendar.account.personal_google]
+    name = "rovythe"
+    type = "google"
+
+[control_center]
+hidden_tabs = [ "monitor", "power", "bluetooth", "weather", "notifications", "screen-time" ]
+width = 850
+
+    [[control_center.shortcuts]]
+    type = "notification"
+
+    [[control_center.shortcuts]]
+    type = "wifi"
+
+    [[control_center.shortcuts]]
+    type = "caffeine"
+
+    [[control_center.shortcuts]]
+    type = "media"
+
+[desktop_widgets]
+schema_version = 2
+widget_order = [ "desktop-widget-0000000000000001", "desktop-widget-0000000000000004", "desktop-widget-0000000000000005" ]
+
+    [desktop_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [desktop_widgets.widget.desktop-widget-0000000000000001]
+    box_height = 144.0
+    box_width = 272.0
+    cx = 160.0
+    cy = 680.0
+    output = "VGA-1"
+    placement_height = 768.0
+    placement_width = 1024.0
+    rotation = 0.0
+    type = "media_player"
+
+        [desktop_widgets.widget.desktop-widget-0000000000000001.settings]
+        album_art_background = false
+        album_art_blur = 8
+        audio_visualizer = true
+        background = true
+        background_opacity = 0.5
+        background_radius = 15
+        hide_when_no_media = true
+        layout = "horizontal"
+        shadow = true
+
+    [desktop_widgets.widget.desktop-widget-0000000000000004]
+    box_height = 112.0
+    box_width = 240.0
+    cx = 888.0
+    cy = 240.0
+    output = "VGA-1"
+    placement_height = 768.0
+    placement_width = 1024.0
+    rotation = 0.0
+    type = "weather"
+
+        [desktop_widgets.widget.desktop-widget-0000000000000004.settings]
+        background_opacity = 0.5
+        forecast_days = 2
+        show_forecast = true
+
+    [desktop_widgets.widget.desktop-widget-0000000000000005]
+    box_height = 96.0
+    box_width = 240.0
+    cx = 888.0
+    cy = 80.0
+    output = "VGA-1"
+    placement_height = 768.0
+    placement_width = 1024.0
+    rotation = 0.0
+    type = "clock"
+
+        [desktop_widgets.widget.desktop-widget-0000000000000005.settings]
+        background_opacity = 0.5
+        format = "{:%H:%M:%S}"
+
+[dock]
+active_opacity = 0.30999999307096004
+background_opacity = 0.29999999329447746
+icon_size = 36
+inactive_opacity = 0.29999999329447746
+
+[location]
+address = "Bastos, São Paulo, Brasil"
+
+[lockscreen]
+blur_intensity = 0.0
+transition = [ "fade" ]
+
+[lockscreen_widgets]
+enabled = true
+schema_version = 2
+widget_order = [
+    "lockscreen-login-box@VGA-1",
+    "lockscreen-widget-0000000000000001",
+    "lockscreen-widget-0000000000000002",
+    "lockscreen-widget-0000000000000003"
+]
+
+    [lockscreen_widgets.grid]
+    cell_size = 64
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@VGA-1"]
+    box_height = 70.0
+    box_width = 400.0
+    cx = 512.0
+    cy = 547.0
+    output = "VGA-1"
+    placement_height = 768.0
+    placement_width = 1024.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@VGA-1".settings]
+        background_color = "surface_container_low"
+        background_opacity = 0.0
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 0.0
+        input_radius = 6.0
+        layout = "compact"
+        show_caps_lock = false
+        show_keyboard_layout = false
+        show_login_button = false
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = false
+        show_session_buttons = true
+        show_unlock_hint = false
+        show_weather = false
+
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000001]
+    box_height = 128.0
+    box_width = 320.0
+    cx = 160.0
+    cy = 144.0
+    output = "VGA-1"
+    placement_height = 768.0
+    placement_width = 1024.0
+    rotation = 0.0
+    type = "media_player"
+
+        [lockscreen_widgets.widget.lockscreen-widget-0000000000000001.settings]
+        album_art_background = false
+        audio_visualizer = true
+        background_color = "on_tertiary"
+        background_opacity = 0.0
+        background_padding = 10
+        background_radius = 32
+        color = "primary"
+        font_family = "Adwaita Mono"
+        hide_when_no_media = false
+        layout = "horizontal"
+        shadow = true
+
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000002]
+    box_height = 128.0
+    box_width = 128.0
+    cx = 864.0
+    cy = 611.0
+    output = "VGA-1"
+    placement_height = 768.0
+    placement_width = 1024.0
+    rotation = 0.0
+    type = "weather"
+
+        [lockscreen_widgets.widget.lockscreen-widget-0000000000000002.settings]
+        background_opacity = 0.0
+
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000003]
+    box_height = 128.0
+    box_width = 192.0
+    cx = 832.0
+    cy = 192.0
+    output = "VGA-1"
+    placement_height = 768.0
+    placement_width = 1024.0
+    rotation = 0.0
+    type = "clock"
+
+        [lockscreen_widgets.widget.lockscreen-widget-0000000000000003.settings]
+        background_color = "surface"
+        background_opacity = 0.0
+        background_radius = 32
+        clock_style = "digital"
+        color = "on_surface"
+
+[notification]
+background_opacity = 0.9999999776482582
+collapse_on_dismiss = false
+enable_daemon = false
+show_actions = false
+
+[osd]
+enabled = false
+
+[shell]
+avatar_path = "/home/rovythe/Downloads/miyabi.png"
+card_borders = false
+corner_radius_scale = 2.0
+font_family = "Cantarell"
+input_borders = false
+lang = "pt-BR"
+polkit_agent = true
+popup_borders = false
+popup_shadows = false
+
+    [shell.animation]
+    speed = 1.1000000163912773
+
+    [shell.launcher]
+    categories = false
+
+        [shell.launcher.providers.calculator]
+        global = true
+
+        [shell.launcher.providers.emoji]
+        global = true
+
+        [shell.launcher.providers.session]
+        global = false
+
+        [shell.launcher.providers.wallpaper]
+        global = false
+
+    [shell.panel]
+    control_center_position = "top_center"
+    launcher_placement = "attached"
+    session_placement = "floating"
+    session_position = "center_right"
+    transparency_mode = "glass"
+
+    [shell.screen_corners]
+    size = 29
+
+    [[shell.session.actions]]
+    action = "lock"
+    countdown_seconds = 0.0
+    enabled = true
+    shortcut = "1"
+    variant = "ghost"
+
+    [[shell.session.actions]]
+    action = "logout"
+    countdown_seconds = 0.0
+    enabled = true
+    shortcut = "2"
+    variant = "ghost"
+
+    [[shell.session.actions]]
+    action = "lock_and_suspend"
+    countdown_seconds = 0.0
+    enabled = true
+    shortcut = "3"
+    variant = "ghost"
+
+    [[shell.session.actions]]
+    action = "reboot"
+    countdown_seconds = 0.0
+    enabled = true
+    shortcut = "4"
+    variant = "ghost"
+
+    [[shell.session.actions]]
+    action = "shutdown"
+    countdown_seconds = 0.0
+    enabled = true
+    shortcut = "5"
+    variant = "ghost"
+
+    [shell.shadow]
+    alpha = 0.3499999921768904
+    direction = "center"
+
+[theme]
+builtin = "Ayu"
+community_palette = "Mine"
+custom_palette = "tifa-mc"
+mode = "dark"
+shell_mode = "dark"
+source = "custom"
+
+    [theme.templates]
+    builtin_ids = [ "btop", "kitty" ]
+
+[wallpaper]
+directory = "/home/rovythe/wallpapers"
+directory_dark = "/home/rovythe/wallpapers"
+transition = [ "disc" ]
+
+    [wallpaper.default]
+    path = "/home/rovythe/wallpapers/wallhaven-p9jx2e.png"
+
+    [wallpaper.last]
+    path = "/home/rovythe/wallpapers/wallhaven-p9jx2e.png"
+
+    [wallpaper.monitors.VGA-1]
+    path = "/home/rovythe/wallpapers/wallhaven-p9jx2e.png"
+
+    [[wallpaper.favorite]]
+    palette_source = "wallpaper"
+    path = "/home/rovythe/wallpapers/Conceito.jpg"
+    theme_mode = "dark"
+    wallpaper_scheme = "m3-content"
+
+    [[wallpaper.favorite]]
+    path = "/home/rovythe/wallpapers/Lotte.jpeg"
+
+    [[wallpaper.favorite]]
+    path = "/home/rovythe/wallpapers/Flowers.jpg"
+
+    [[wallpaper.favorite]]
+    path = "/home/rovythe/wallpapers/Heaven.png"
+
+    [[wallpaper.favorite]]
+    path = "/home/rovythe/wallpapers/Piano_girl.png"
+
+    [[wallpaper.favorite]]
+    path = "/home/rovythe/wallpapers/wallhaven-p9jx2e.png"
+
+    [[wallpaper.favorite]]
+    custom_palette = "tifa-mc"
+    palette_source = "custom"
+    path = "/home/rovythe/wallpapers/Mao.jpeg"
+    theme_mode = "dark"
+
+[widget.clipboard]
+enabled = false
+
+[widget.media]
+rotate_album_art = true
+
+[widget.wallpaper]
+enabled = false
+
+[widget.workspaces]
+pill_scale = 0.75
