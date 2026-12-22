@@ -24,7 +24,7 @@ My goal is to create a clean, minimal and functional desktop environment, combin
 
 ## Preview
 
-<!-- Add screenshots of your desktop here -->
+![CachyOS Niri Desktop](image.png)
 
 <p align="center">
   <i>Desktop screenshots coming soon.</i>
