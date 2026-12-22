@@ -66,7 +66,7 @@ If you want to use them:
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/9581c70f-78ee-4043-9948-844132a070e0" />
 
-<img width="1920" height="1080" alt="CachyOS Niri - Screenshot 2" src="Preview/image.png" />
+<img width="1920" height="1080" alt="CachyOS Niri - Screenshot 2" src="https://raw.githubusercontent.com/Rovythe/CachyOS-Niri/refs/heads/main/Preview/image.png" />
 
 ## Credits
 
