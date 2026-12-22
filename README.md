@@ -24,7 +24,6 @@ My goal is to create a clean, minimal and functional desktop environment, combin
 
 ## Preview
 
-![CachyOS Niri Desktop](image.png)
 
 <p align="center">
   <i>Desktop screenshots coming soon.</i>
@@ -67,6 +66,7 @@ If you want to use them:
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/9581c70f-78ee-4043-9948-844132a070e0" />
 
+<img width="1920" height="1080" alt="CachyOS Niri - Screenshot 2" src="Preview/image.png" />
 
 ## Credits
 
